@@ -37,6 +37,7 @@ import { BrowserRouter } from "react-router-dom";   // ✅ import router
 import App from "./App";
 import "./styles.css";
 import "bootstrap/dist/css/bootstrap.min.css";
+import "bootstrap/dist/js/bootstrap.bundle.min.js";
 
 const container = document.getElementById("root");
 const root = createRoot(container);

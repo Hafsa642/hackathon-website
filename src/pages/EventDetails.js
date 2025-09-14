@@ -10,43 +10,14 @@ const event = {
     Food, swag, and prizes await!`
 };
 
-const styles = {
-    container: {
-        maxWidth: '600px',
-        margin: '40px auto',
-        padding: '32px',
-        background: '#fff',
-        borderRadius: '16px',
-        boxShadow: '0 4px 24px rgba(0,0,0,0.08)',
-        fontFamily: 'Segoe UI, Arial, sans-serif'
-    },
-    title: {
-        fontSize: '2.5rem',
-        fontWeight: '700',
-        marginBottom: '16px',
-        color: 'palevioletred'
-    },
-    info: {
-        fontSize: '1.1rem',
-        marginBottom: '8px',
-        color: '#4a5568'
-    },
-    description: {
-        marginTop: '24px',
-        fontSize: '1.15rem',
-        lineHeight: '1.7',
-        color: '#2d3748'
-    }
-};
-
 function EventDetails() {
     return (
-        <div style={styles.container}>
-            <div style={styles.title}>{event.title}</div>
-            <div style={styles.info}><strong>Date:</strong> {event.date}</div>
-            <div style={styles.info}><strong>Time:</strong> {event.time}</div>
-            <div style={styles.info}><strong>Location:</strong> {event.location}</div>
-            <div style={styles.description}>{event.description}</div>
+        <div className="event-details">
+            <div className="event-details-title">{event.title}</div>
+            <div className="event-details-info"><strong>Date:</strong> {event.date}</div>
+            <div className="event-details-info"><strong>Time:</strong> {event.time}</div>
+            <div className="event-details-info"><strong>Location:</strong> {event.location}</div>
+            <div className="event-details-description">{event.description}</div>
         </div>
     );
 }

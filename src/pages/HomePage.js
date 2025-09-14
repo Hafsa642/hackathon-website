@@ -21,8 +21,8 @@ export default function HomePage() {
 
   return (
     <div className="text-center py-5">
-      <h2 className="fw-bold">Welcome to the Event Registration System</h2>
-      <p className="lead text-muted">Find exciting events and book your spot today.</p>
+      <h2 className="fw-bold text-dark">Welcome to the Event Registration System</h2>
+      <p className="lead text-dark">Find exciting events and book your spot today.</p>
       <button
         className="btn btn-lg btn-success shadow"
         onClick={() => navigate("/events")}

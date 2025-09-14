@@ -19,6 +19,13 @@ body{
   padding:0 16px;
 }
 
+@media (max-width: 768px) {
+  .container {
+    margin: 16px auto;
+    padding: 0 12px;
+  }
+}
+
 /* Header */
 .header{
   background:palevioletred;
@@ -82,9 +89,13 @@ body{
 .btn-secondary{
   background:palevioletred;color:#222;margin-left:8px;
 }
+.manage-btn{
+  background-color: rgb(154, 88, 110);
+  color: white;
+}
 
 /* Form */
-.form-page{max-width:600px;margin:0 auto}
+.form-page{max-width:600px;margin:0 auto;padding:0 16px}
 .form label{display:block;margin-bottom:12px}
 .form input, .form textarea{
   width:100%;
@@ -97,4 +108,88 @@ body{
 .error{color:#b00020;font-size:13px}
 
 /* Success */
-.success{max-width:600px;margin:20px auto;text-align:center;padding:20px;background:#fff;border-radius:8px}
+.success{max-width:600px;margin:20px auto;text-align:center;padding:20px;background:transparent;border-radius:8px}
+
+/* Event Details */
+.event-details {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  font-family: 'Segoe UI, Arial, sans-serif';
+}
+
+.event-details-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: palevioletred;
+}
+
+.event-details-info {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #4a5568;
+}
+
+.event-details-description {
+  margin-top: 24px;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #2d3748;
+}
+
+@media (max-width: 768px) {
+  .event-details {
+    margin: 20px auto;
+    padding: 16px;
+  }
+  .event-details-title {
+    font-size: 2rem;
+  }
+  .event-details-info {
+    font-size: 1rem;
+  }
+  .event-details-description {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-page {
+    padding: 0 12px;
+  }
+  .success {
+    margin: 16px auto;
+    padding: 16px;
+  }
+  .home {
+    padding: 32px 0;
+  }
+  .header {
+    padding: 8px 0;
+  }
+  .grid {
+    gap: 12px;
+  }
+  .card {
+    padding: 12px;
+  }
+}
+
+/* Admin Panel */
+.events-list {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  list-style-type: none;
+  padding: 0;
+  flex-wrap: wrap;
+}
+.events-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

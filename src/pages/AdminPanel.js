@@ -49,11 +49,14 @@ export default function AdminPanel() {
   }, []);
 
   const handleDelete = async (id) => {
+    if (!window.confirm("Are you sure you want to delete this event?")) return;
     try {
       await deleteDoc(doc(db, "events", id));
       setEvents(events.filter(event => event.id !== id));
+      alert("Event deleted successfully.");
     } catch (error) {
       console.log("Delete failed, using dummy remove:", error);
+      alert("Failed to delete event. Please try again.");
       setEvents(events.filter(event => event.id !== id));
     }
   };
@@ -84,7 +87,7 @@ export default function AdminPanel() {
         {events.map(event => (
           <li key={event.id}>
             {event.name}
-            <button onClick={() => handleDelete(event.id)}>Delete</button>
+            <button className="manage-btn" onClick={() => handleDelete(event.id)} aria-label="Delete event">🗑️ Delete</button>
           </li>
         ))}
       </ul>
