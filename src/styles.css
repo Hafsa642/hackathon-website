@@ -1,0 +1,100 @@
+:root{
+  --primary: #2b6cb0;
+  --muted: #666;
+  --card-bg: #fff;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:#f6f8fb;
+  color:#111;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{
+  max-width:1000px;
+  margin:24px auto;
+  padding:0 16px;
+}
+
+/* Header */
+.header{
+  background:palevioletred;
+  border-bottom:1px solid #eee;
+  padding:12px 0;
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo{margin:0;font-size:18px}
+.nav-link{
+  margin-left:12px;
+  text-decoration:none;
+  color:var(--muted);
+}
+.nav-link:hover{color:var(--primary)}
+
+/* Home */
+.home{
+  text-align:center;
+  padding:40px 0;
+}
+
+/* Grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:16px;
+}
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .grid{grid-template-columns:1fr}
+}
+
+/* Cards */
+.card{
+  background:var(--card-bg);
+  border-radius:8px;
+  box-shadow:0 2px 6px rgba(83, 83, 135, 0.04);
+  padding:16px;
+}
+.card-title{margin:0 0 8px 0}
+.card-date{font-size:13px;color:var(--muted);margin:0 0 8px 0}
+.card-desc{font-size:14px;margin-bottom:12px}
+
+/* Buttons */
+.btn{
+  background:var(--primary);
+  color:palevioletred;
+  border:none;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+.btn:disabled{opacity:0.6;cursor:not-allowed}
+.btn-primary{background:var(--primary)}
+.btn-secondary{
+  background:palevioletred;color:#222;margin-left:8px;
+}
+
+/* Form */
+.form-page{max-width:600px;margin:0 auto}
+.form label{display:block;margin-bottom:12px}
+.form input, .form textarea{
+  width:100%;
+  padding:10px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  margin-top:6px;
+}
+.form-actions{margin-top:12px}
+.error{color:#b00020;font-size:13px}
+
+/* Success */
+.success{max-width:600px;margin:20px auto;text-align:center;padding:20px;background:#fff;border-radius:8px}

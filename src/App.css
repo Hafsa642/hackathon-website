@@ -14,14 +14,14 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: rgb(154, 88, 110);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: black;
 }
 
 .App-link {
@@ -36,3 +36,136 @@
     transform: rotate(360deg);
   }
 }
+/* Extra custom styles for a stylish look */
+
+body {
+  background: linear-gradient(120deg, #f6f9fc, #eef2f7);
+}
+
+.hover-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hover-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(174, 78, 78, 0.1);
+}
+
+.btn { 
+  background-color: #ca4b88;
+  transition: all 0.2s ease;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+
+h2, h4 {
+  color: #ca4b88;
+}
+body {
+  background: linear-gradient(135deg, #f6f9fc, #eef2f7);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(158, 67, 67, 0.1);
+}
+
+.btn {
+  transition: transform 0.15s ease-in-out;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+/* Container padding */
+.admin-container {
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+/* Dashboard heading */
+.admin-container h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+/* Cards container */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Card style */
+.card {
+  padding: 1.5rem;
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Card colors */
+.card-blue { background-color: #3b82f6; }   /* Tailwind blue-500 */
+.card-green { background-color: #10b981; }  /* Tailwind green-500 */
+.card-yellow { background-color: #facc15; color: #333; } /* Tailwind yellow-500 */
+
+/* Card heading and number */
+.card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.card p {
+  font-size: 20px;
+  /* font-weight: bold; */
+}
+
+/* Events list */
+.events-list {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.events-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid #e5e5e5;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.events-list li:hover {
+  background-color: #f3f4f6;
+}
+
+.events-list button {
+  background-color: #ef4444; /* Tailwind red-500 */
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.events-list button:hover {
+  background-color: #dc2626; /* Tailwind red-600 */
+}
+

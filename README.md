@@ -68,3 +68,24 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Event Registration System (React + Firebase)
+
+## Setup
+1. `npx create-react-app event-registration`
+2. `cd event-registration`
+3. `npm install firebase react-router-dom`
+4. Replace files in `src` and `public` with the provided files.
+5. Open `src/firebase.js` and paste your Firebase config.
+6. In Firebase Console, enable Firestore (no rules needed for dev; set secure rules before production).
+7. Add some events manually in Firestore `events` collection with fields: `title`, `date`, `description`, `location`.
+8. Run: `npm start`
+
+## Firestore collections
+- `events` — documents with fields `title`, `date`, `description`, `location`
+- `registrations` — documents created by the app with fields: `eventId`, `eventTitle`, `name`, `email`, `phone`, `timestamp`
+
+## Optional / next steps
+- Add Authentication (Google sign-in)
+- Add event images (Firebase Storage)
+- Create an admin page to view registrations (protect via Auth)
+- Host on Firebase Hosting
